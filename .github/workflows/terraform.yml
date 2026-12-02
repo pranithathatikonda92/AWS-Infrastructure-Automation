@@ -69,12 +69,10 @@ jobs:
           retention-days: 1
 
   terraform-apply:
+    if: github.event_name == 'workflow_dispatch'
     name: Terraform Apply
     needs: terraform-plan
     runs-on: ubuntu-latest
-
-    environment:
-      name: production
 
     steps:
       - name: Checkout Repository
