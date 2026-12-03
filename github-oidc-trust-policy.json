@@ -12,9 +12,9 @@
           "token.actions.githubusercontent.com:aud": "sts.amazonaws.com"
         },
         "StringLike": {
-          "token.actions.githubusercontent.com:sub": "repo:pranithathatikonda92/AWS-Infrastructure-Automation:ref:refs/heads/main"
+          "token.actions.githubusercontent.com:sub": "repo:pranithathatikonda92@36094505/AWS-Infrastructure-Automation@1479408728:ref:refs/heads/main"
         }
       }
     }
-]
+ ]
 }
