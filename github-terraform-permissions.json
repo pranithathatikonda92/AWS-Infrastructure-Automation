@@ -48,6 +48,7 @@
         "s3:GetBucketWebsite",
         "s3:GetAccelerateConfiguration",
         "s3:GetBucketRequestPayment",
+        "s3:GetBucketLogging",
         "s3:ListBucket",
         "s3:GetBucketVersioning",
         "s3:PutBucketVersioning",
