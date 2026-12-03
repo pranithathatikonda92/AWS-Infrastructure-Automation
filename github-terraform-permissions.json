@@ -52,6 +52,7 @@
         "s3:GetLifecycleConfiguration",
         "s3:GetReplicationConfiguration",
         "s3:GetBucketPolicyStatus",
+        "s3:GetBucketObjectLockConfiguration",
         "s3:ListBucket",
         "s3:GetBucketVersioning",
         "s3:PutBucketVersioning",
