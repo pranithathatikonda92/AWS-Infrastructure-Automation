@@ -46,6 +46,7 @@
         "s3:GetBucketAcl",
         "s3:GetBucketCORS",
         "s3:GetBucketWebsite",
+        "s3:GetAccelerateConfiguration",
         "s3:ListBucket",
         "s3:GetBucketVersioning",
         "s3:PutBucketVersioning",
