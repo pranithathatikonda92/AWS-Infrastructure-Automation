@@ -71,6 +71,8 @@ jobs:
     if: github.event_name == 'workflow_dispatch'
     name: Terraform Apply
     needs: terraform-plan
+    environment:
+      name: terraform-apply
     runs-on: ubuntu-latest
 
     steps:
